@@ -1,0 +1,4 @@
+interface:
+  display_name: "SB3U Live 协作"
+  short_description: "连接 SB3U Live，定位当前网格并在独立副本中验包和检查动骨"
+  default_prompt: "请用 $sb3u-live 只读检查现有窗口和当前选中的网格。"

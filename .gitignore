@@ -1,0 +1,22 @@
+# Only source, no local builds, generated content or user data
+*
+!*/
+!/.gitignore
+!/.gitattributes
+!/LICENSE
+!/README.md
+!/README.zh-CN.md
+!/THIRD_PARTY_NOTICES.md
+!/AGENTS.md
+!/requirements.txt
+!/build.py
+!/package_source.py
+!/tests/test_source.py
+!/tests/smoke.py
+!/src/*.cs
+!/python/Live/*.py
+!/python/build/*.py
+!/python/scripts/*.py
+!/skills/sb3u-live/SKILL.md
+!/skills/sb3u-live/agents/openai.yaml
+!/docs/OPERATIONS.md
